@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "雀神计算器 Mahjong Calc",
+    "slug": "mahjong-calc",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "用于拍摄麻将手牌并识别计算听牌与何切建议。",
+        "NSPhotoLibraryUsageDescription": "用于从相册选择麻将游戏截图或实拍照片进行识别计算。"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0A3622",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_MEDIA_IMAGES"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "允许访问相册以导入麻将截图或手牌照片。",
+          "cameraPermission": "允许使用相机拍摄麻将手牌进行识别计算。"
+        }
+      ]
+    ],
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/favicon.png",
+      "name": "雀神計算器",
+      "shortName": "雀神計算",
+      "themeColor": "#051E12",
+      "backgroundColor": "#082D1C"
+    }
+  }
+}

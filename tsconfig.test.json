@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "target": "ES2022",
+    "module": "CommonJS",
+    "types": ["node"],
+    "esModuleInterop": true,
+    "outDir": ".test-out",
+    "rootDir": "src",
+    "skipLibCheck": true
+  },
+  "include": ["src/engine/**/*.ts"]
+}

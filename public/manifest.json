@@ -1,0 +1,19 @@
+{
+  "name": "雀神計算器 · Mahjong Calc",
+  "short_name": "雀神計算",
+  "description": "多規則麻將聽牌練習、拍照算牌與胡牌算分工具",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#051E12",
+  "background_color": "#082D1C",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
