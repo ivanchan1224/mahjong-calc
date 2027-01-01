@@ -3,6 +3,7 @@ import { StatusBar } from 'expo-status-bar';
 import React, { Component, ErrorInfo, ReactNode, useState } from 'react';
 import { ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
+import { MahjongTile } from './src/components/MahjongTile';
 import { AppProvider, useApp } from './src/context/AppContext';
 import { CalculatorScreen } from './src/screens/CalculatorScreen';
 import { LeaderboardScreen } from './src/screens/LeaderboardScreen';
@@ -30,7 +31,7 @@ function MainApp() {
       {/* Top Brand Bar */}
       <View style={styles.topBar}>
         <View style={styles.brandLeft}>
-          <Text style={styles.brandEmoji}>🀄</Text>
+          <MahjongTile tile="7z" size="xs" />
           <Text style={styles.brandTitle}>{t.appName}</Text>
         </View>
         <TouchableOpacity
